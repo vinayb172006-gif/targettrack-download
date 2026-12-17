@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101827">
+<meta name="description" content="TargetTrack - Set goals, manage tasks and track your productivity. Download the Android app.">
+<title>TargetTrack | Achieve More Every Day</title>
+
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+
+html { scroll-behavior:smooth; }
+
+body {
+    font-family: Arial, sans-serif;
+    background:#101827;
+    color:#f8fafc;
+    line-height:1.6;
+}
+
+header {
+    padding:22px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    border-bottom:1px solid #29364a;
+}
+
+.logo { font-size:25px; font-weight:800; color:#fff; }
+.logo span { color:#60a5fa; }
+
+nav a {
+    color:#cbd5e1;
+    text-decoration:none;
+    margin-left:25px;
+    font-size:14px;
+}
+
+nav a:hover { color:#60a5fa; }
+
+.hero {
+    padding:100px 8% 90px;
+    text-align:center;
+    background:radial-gradient(ellipse at top,#203c69,#101827 65%);
+}
+
+.tag {
+    display:inline-block;
+    color:#93c5fd;
+    background:#1e3a5f;
+    padding:8px 17px;
+    border-radius:30px;
+    font-size:13px;
+    margin-bottom:25px;
+}
+
+.hero h1 {
+    font-size:clamp(42px,7vw,72px);
+    line-height:1.12;
+    margin-bottom:22px;
+}
+
+.hero h1 span { color:#60a5fa; }
+
+.hero p {
+    color:#bdc9d9;
+    max-width:620px;
+    margin:0 auto 32px;
+    font-size:17px;
+}
+
+.btn {
+    display:inline-block;
+    background:#3b82f6;
+    color:white;
+    padding:16px 30px;
+    border-radius:9px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.2s;
+}
+
+.btn:hover {
+    background:#2563eb;
+    transform:translateY(-2px);
+}
+
+.note { margin-top:17px; color:#94a3b8; font-size:13px; }
+
+section { padding:75px 8%; }
+
+.section-title {
+    text-align:center;
+    font-size:34px;
+    margin-bottom:14px;
+}
+
+.section-subtitle {
+    text-align:center;
+    color:#94a3b8;
+    margin-bottom:40px;
+}
+
+.features {
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.feature {
+    background:#1b293c;
+    padding:28px;
+    border:1px solid #2b3a50;
+    border-radius:15px;
+}
+
+.feature .emoji { font-size:32px; }
+.feature h3 { margin:15px 0 8px; }
+.feature p { color:#aebdd0; font-size:14px; }
+
+.download {
+    text-align:center;
+    background:#172941;
+}
+
+.download p {
+    color:#bdc9d9;
+    margin:15px auto 27px;
+    max-width:600px;
+}
+
+.steps {
+    max-width:650px;
+    margin:auto;
+}
+
+.steps p {
+    padding:13px;
+    margin:10px 0;
+    background:#1b293c;
+    border-radius:8px;
+    color:#dbeafe;
+}
+
+footer {
+    padding:30px 8%;
+    text-align:center;
+    border-top:1px solid #29364a;
+    color:#94a3b8;
+    font-size:13px;
+}
+
+@media(max-width:600px) {
+    header { padding:18px 5%; }
+    nav a { margin-left:10px; font-size:12px; }
+    .hero { padding:75px 6%; }
+    section { padding:60px 6%; }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Target<span>Track.</span></div>
+    <nav>
+        <a href="#features">Features</a>
+        <a href="#download">Download</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero">
+    <div class="tag">YOUR GOALS. YOUR PROGRESS.</div>
+
+    <h1>Turn Your Targets<br>Into <span>Achievements.</span></h1>
+
+    <p>
+        Take control of your productivity.
+        Set meaningful targets, organize your tasks
+        and track your progress with TargetTrack.
+    </p>
+
+    <a class="btn" href="#download">↓ Download TargetTrack</a>
+
+    <div class="note">Android App · Version 1.0</div>
+</section>
+
+<section id="features">
+    <h2 class="section-title">Everything You Need</h2>
+    <p class="section-subtitle">
+        Simple tools to help you stay focused and consistent.
+    </p>
+
+    <div class="features">
+
+        <div class="feature">
+            <div class="emoji">🎯</div>
+            <h3>Target Management</h3>
+            <p>Create, organize and manage your personal targets.</p>
+        </div>
+
+        <div class="feature">
+            <div class="emoji">✅</div>
+            <h3>Task Tracking</h3>
+            <p>Break targets into tasks and mark your progress.</p>
+        </div>
+
+        <div class="feature">
+            <div class="emoji">📅</div>
+            <h3>Calendar</h3>
+            <p>Keep track of your deadlines and scheduled work.</p>
+        </div>
+
+        <div class="feature">
+            <div class="emoji">📊</div>
+            <h3>Analytics</h3>
+            <p>Understand your productivity and achievements.</p>
+        </div>
+
+        <div class="feature">
+            <div class="emoji">🔔</div>
+            <h3>Daily Reminders</h3>
+            <p>Get reminders to stay on track with your targets.</p>
+        </div>
+
+        <div class="feature">
+            <div class="emoji">🌙</div>
+            <h3>Dark Mode</h3>
+            <p>Choose a comfortable dark appearance.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="download" id="download">
+    <h2 class="section-title">Start Achieving More</h2>
+
+    <p>
+        Download TargetTrack for Android and take
+        the next step towards completing your goals.
+    </p>
+
+    <!-- Replace the link below with your Google Drive APK link -->
+    <a class="btn"
+       href="https://drive.google.com/file/d/1xwbIfj_KZh8zT6jrt29B1FaL0huNWeX3/view?usp=sharing"
+       target="_blank"
+       rel="noopener">
+       ↓ Download APK
+    </a>
+
+    <div class="note">TargetTrack · Android · Version 1.0</div>
+</section>
+
+<section>
+    <h2 class="section-title">How to Install</h2>
+    <p class="section-subtitle">Get started in a few simple steps.</p>
+
+    <div class="steps">
+        <p>01 — Click the Download APK button.</p>
+        <p>02 — Download the APK file to your Android phone.</p>
+        <p>03 — Open the downloaded file.</p>
+        <p>04 — Allow installation from this source if Android asks.</p>
+        <p>05 — Tap Install and start using TargetTrack.</p>
+    </div>
+</section>
+</main>
+
+<footer>
+    <p>© 2026 TargetTrack. All rights reserved.</p>
+    <p>Made to help you achieve your targets.</p>
+</footer>
+
+</body>
+</html>
